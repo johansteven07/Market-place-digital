@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace Estudiantil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Marketplace Estudiantil</h1>
+    <input type="text" id="search" placeholder="Buscar producto...">
+  </header>
+
+  <main>
+    <!-- Productos existentes -->
+    <section id="productos">
+      <div class="card">
+        <img src="img/libro1.jpg" alt="Libro">
+        <h3>Libro de Programación</h3>
+        <p>$20000</p>
+        <button class="btn-carrito">Agregar al carrito</button>
+        <button class="btn-eliminar">❌ Eliminar</button>
+      </div>
+
+      <div class="card">
+        <img src="img/calculadora.jpg" alt="Calculadora">
+        <h3>Calculadora Científica</h3>
+        <p>$50000</p>
+        <button class="btn-carrito">Agregar al carrito</button>
+        <button class="btn-eliminar">❌ Eliminar</button>
+      </div>
+    </section>
+
+    <!-- Carrito -->
+    <aside id="carrito">
+      <h2>Carrito</h2>
+      <ul id="lista-carrito"></ul>
+      <p>Total: <span id="total">$0</span></p>
+      <button id="vaciar-carrito">Vaciar carrito</button>
+    </aside>
+  </main>
+
+  <!-- Formulario para publicar productos -->
+  <section id="publicar">
+    <h2>Publicar producto</h2>
+    <form id="form-producto">
+      <input type="text" id="nombre" placeholder="Nombre del producto" required>
+      <input type="number" id="precio" placeholder="Precio" required>
+      <input type="text" id="imagen" placeholder="URL de la imagen">
+      <button type="submit">Agregar producto</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
